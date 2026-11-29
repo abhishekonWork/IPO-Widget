@@ -606,11 +606,11 @@
     "gmp_extremes": {
       "opening": 32.31,
       "highest": 36.92,
-      "lowest": 29.23,
+      "lowest": 27.69,
       "frozen": false
     },
-    "last_gmp": 19,
-    "last_direction": "flat",
+    "last_gmp": 18,
+    "last_direction": "down",
     "last_seen_day": "2026-11-29",
     "prev_day_close_gmp": 19
   },
