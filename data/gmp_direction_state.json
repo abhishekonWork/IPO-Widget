@@ -501,7 +501,7 @@
   "BLS Polymers": {
     "last_gmp": 69,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 69,
     "gmp_extremes": {
       "opening": 16.67,
@@ -519,7 +519,7 @@
     },
     "last_gmp": 15,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 15
   },
   "EAAA India Alternatives": {
@@ -543,7 +543,7 @@
     },
     "last_gmp": 8,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 8
   },
   "M.K.Sons Fine Jewels": {
@@ -555,7 +555,7 @@
     },
     "last_gmp": 11,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 11
   },
   "Crystal Crop Protection": {
@@ -567,13 +567,13 @@
     },
     "last_gmp": 17,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 17
   },
   "Mahanadi Coalfields": {
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 0,
     "gmp_extremes": {
       "opening": 4.23,
@@ -585,7 +585,7 @@
   "Foodlink F&B Holdings": {
     "last_gmp": 3,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 3,
     "gmp_extremes": {
       "opening": 6.28,
@@ -610,8 +610,8 @@
       "frozen": false
     },
     "last_gmp": 19,
-    "last_direction": "up",
-    "last_seen_day": "2026-11-29",
+    "last_direction": "flat",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 19
   },
   "Matangi Rubber": {
@@ -623,7 +623,7 @@
     },
     "last_gmp": 30,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 30
   },
   "Swara Baby Products": {
@@ -635,7 +635,7 @@
     },
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-11-29",
+    "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 1
   }
 }
