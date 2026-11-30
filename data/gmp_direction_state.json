@@ -583,14 +583,14 @@
     }
   },
   "Foodlink F&B Holdings": {
-    "last_gmp": 2,
+    "last_gmp": 1,
     "last_direction": "down",
     "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 3,
     "gmp_extremes": {
       "opening": 6.28,
       "highest": 14.14,
-      "lowest": 1.31,
+      "lowest": 0.52,
       "frozen": false
     }
   },
@@ -598,11 +598,11 @@
     "gmp_extremes": {
       "opening": 19.03,
       "highest": 19.03,
-      "lowest": 19.03,
+      "lowest": 15.86,
       "frozen": false
     },
-    "last_gmp": 90,
-    "last_direction": null,
+    "last_gmp": 75,
+    "last_direction": "down",
     "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": null
   },
@@ -625,8 +625,8 @@
       "lowest": 12.21,
       "frozen": false
     },
-    "last_gmp": 26,
-    "last_direction": "down",
+    "last_gmp": 28,
+    "last_direction": "up",
     "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": 30
   },
@@ -643,14 +643,22 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 153,
-    "last_direction": null,
+    "last_gmp": 164,
+    "last_direction": "up",
     "last_seen_day": "2026-11-30",
     "prev_day_close_gmp": null,
     "gmp_extremes": {
       "opening": 23.29,
-      "highest": 23.29,
+      "highest": 24.96,
       "lowest": 23.29,
+      "frozen": false
+    }
+  },
+  "Tmc Transformers (India)": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
       "frozen": false
     }
   }
