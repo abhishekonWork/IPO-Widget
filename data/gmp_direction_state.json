@@ -658,15 +658,23 @@
     "gmp_extremes": {
       "opening": 12.46,
       "highest": 12.46,
-      "lowest": 5.76,
+      "lowest": 5.45,
       "frozen": false
     },
-    "last_gmp": 37,
+    "last_gmp": 35,
     "last_direction": "down",
     "last_seen_day": "2026-12-01",
     "prev_day_close_gmp": 80
   },
   "Travelstack Tech": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Gujarat Victory Forging": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
