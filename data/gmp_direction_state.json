@@ -625,8 +625,8 @@
       "lowest": 12.21,
       "frozen": false
     },
-    "last_gmp": 34,
-    "last_direction": "flat",
+    "last_gmp": 32,
+    "last_direction": "down",
     "last_seen_day": "2026-12-01",
     "prev_day_close_gmp": 34
   },
@@ -656,14 +656,22 @@
   },
   "Tmc Transformers (India)": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 12.46,
+      "highest": 12.46,
+      "lowest": 12.46,
       "frozen": false
     },
     "last_gmp": 80,
     "last_direction": "flat",
     "last_seen_day": "2026-12-01",
     "prev_day_close_gmp": 80
+  },
+  "Travelstack Tech": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
   }
 }
