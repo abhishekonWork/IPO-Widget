@@ -643,8 +643,8 @@
     "prev_day_close_gmp": 2
   },
   "Encube Ethicals": {
-    "last_gmp": 184,
-    "last_direction": "up",
+    "last_gmp": 170,
+    "last_direction": "down",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 186,
     "gmp_extremes": {
@@ -661,8 +661,8 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 33,
-    "last_direction": "up",
+    "last_gmp": 27,
+    "last_direction": "down",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 56
   },
@@ -675,6 +675,14 @@
     }
   },
   "Gujarat Victory Forging": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Mehta Hitech": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
