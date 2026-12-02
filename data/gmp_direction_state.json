@@ -621,11 +621,11 @@
   "Matangi Rubber": {
     "gmp_extremes": {
       "opening": 12.21,
-      "highest": 20.35,
+      "highest": 22.09,
       "lowest": 12.21,
       "frozen": false
     },
-    "last_gmp": 35,
+    "last_gmp": 38,
     "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 34
@@ -643,7 +643,7 @@
     "prev_day_close_gmp": 2
   },
   "Encube Ethicals": {
-    "last_gmp": 185,
+    "last_gmp": 186,
     "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 186,
@@ -661,7 +661,7 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 37,
+    "last_gmp": 40,
     "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 56
@@ -680,13 +680,29 @@
   },
   "Gujarat Victory Forging": {
     "gmp_extremes": {
+      "opening": 6.58,
+      "highest": 6.58,
+      "lowest": 6.58,
+      "frozen": false
+    },
+    "last_gmp": 10,
+    "last_direction": null,
+    "last_seen_day": "2026-12-02",
+    "prev_day_close_gmp": null
+  },
+  "Mehta Hitech": {
+    "gmp_extremes": {
       "opening": null,
       "highest": null,
       "lowest": null,
       "frozen": false
-    }
+    },
+    "last_gmp": 24,
+    "last_direction": null,
+    "last_seen_day": "2026-12-02",
+    "prev_day_close_gmp": null
   },
-  "Mehta Hitech": {
+  "InCred Holdings": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
