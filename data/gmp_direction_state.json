@@ -601,8 +601,8 @@
       "lowest": 3.17,
       "frozen": false
     },
-    "last_gmp": 15,
-    "last_direction": "down",
+    "last_gmp": 20,
+    "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 24
   },
@@ -643,8 +643,8 @@
     "prev_day_close_gmp": 2
   },
   "Encube Ethicals": {
-    "last_gmp": 170,
-    "last_direction": "down",
+    "last_gmp": 185,
+    "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 186,
     "gmp_extremes": {
@@ -661,18 +661,22 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 27,
-    "last_direction": "down",
+    "last_gmp": 37,
+    "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 56
   },
   "Travelstack Tech": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 1.14,
+      "highest": 1.14,
+      "lowest": 1.14,
       "frozen": false
-    }
+    },
+    "last_gmp": 2,
+    "last_direction": null,
+    "last_seen_day": "2026-12-02",
+    "prev_day_close_gmp": null
   },
   "Gujarat Victory Forging": {
     "gmp_extremes": {
