@@ -598,10 +598,10 @@
     "gmp_extremes": {
       "opening": 19.03,
       "highest": 19.03,
-      "lowest": 4.65,
+      "lowest": 3.17,
       "frozen": false
     },
-    "last_gmp": 22,
+    "last_gmp": 15,
     "last_direction": "down",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 24
@@ -613,20 +613,20 @@
       "lowest": 23.08,
       "frozen": false
     },
-    "last_gmp": 15,
-    "last_direction": "flat",
+    "last_gmp": 18,
+    "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 15
   },
   "Matangi Rubber": {
     "gmp_extremes": {
       "opening": 12.21,
-      "highest": 19.77,
+      "highest": 20.35,
       "lowest": 12.21,
       "frozen": false
     },
-    "last_gmp": 34,
-    "last_direction": "flat",
+    "last_gmp": 35,
+    "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 34
   },
@@ -634,17 +634,17 @@
     "gmp_extremes": {
       "opening": 6.31,
       "highest": 6.31,
-      "lowest": 0.9,
+      "lowest": 0.45,
       "frozen": false
     },
-    "last_gmp": 1,
+    "last_gmp": 0,
     "last_direction": "down",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 2
   },
   "Encube Ethicals": {
-    "last_gmp": 183,
-    "last_direction": "down",
+    "last_gmp": 184,
+    "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 186,
     "gmp_extremes": {
@@ -661,8 +661,8 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 26,
-    "last_direction": "down",
+    "last_gmp": 33,
+    "last_direction": "up",
     "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 56
   },
