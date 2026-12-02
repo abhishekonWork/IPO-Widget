@@ -567,13 +567,13 @@
     },
     "last_gmp": 17,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-01",
+    "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 17
   },
   "Mahanadi Coalfields": {
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-01",
+    "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 0,
     "gmp_extremes": {
       "opening": 4.23,
@@ -585,7 +585,7 @@
   "Foodlink F&B Holdings": {
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-01",
+    "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 1,
     "gmp_extremes": {
       "opening": 6.28,
@@ -601,10 +601,10 @@
       "lowest": 4.65,
       "frozen": false
     },
-    "last_gmp": 24,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-01",
-    "prev_day_close_gmp": 45
+    "last_gmp": 22,
+    "last_direction": "down",
+    "last_seen_day": "2026-12-02",
+    "prev_day_close_gmp": 24
   },
   "Monomark Engineering": {
     "gmp_extremes": {
@@ -614,9 +614,9 @@
       "frozen": false
     },
     "last_gmp": 15,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-01",
-    "prev_day_close_gmp": 17
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-02",
+    "prev_day_close_gmp": 15
   },
   "Matangi Rubber": {
     "gmp_extremes": {
@@ -626,8 +626,8 @@
       "frozen": false
     },
     "last_gmp": 34,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-01",
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 34
   },
   "Swara Baby Products": {
@@ -637,16 +637,16 @@
       "lowest": 0.9,
       "frozen": false
     },
-    "last_gmp": 2,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-01",
+    "last_gmp": 1,
+    "last_direction": "down",
+    "last_seen_day": "2026-12-02",
     "prev_day_close_gmp": 2
   },
   "Encube Ethicals": {
-    "last_gmp": 186,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-01",
-    "prev_day_close_gmp": 166,
+    "last_gmp": 183,
+    "last_direction": "down",
+    "last_seen_day": "2026-12-02",
+    "prev_day_close_gmp": 186,
     "gmp_extremes": {
       "opening": 23.29,
       "highest": 28.31,
@@ -658,13 +658,13 @@
     "gmp_extremes": {
       "opening": 12.46,
       "highest": 12.46,
-      "lowest": 5.45,
+      "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 56,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-01",
-    "prev_day_close_gmp": 80
+    "last_gmp": 26,
+    "last_direction": "down",
+    "last_seen_day": "2026-12-02",
+    "prev_day_close_gmp": 56
   },
   "Travelstack Tech": {
     "gmp_extremes": {
