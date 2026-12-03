@@ -601,7 +601,7 @@
       "lowest": 3.17,
       "frozen": false
     },
-    "last_gmp": 24,
+    "last_gmp": 31,
     "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 20
@@ -643,13 +643,13 @@
     "prev_day_close_gmp": 0
   },
   "Encube Ethicals": {
-    "last_gmp": 189,
+    "last_gmp": 213,
     "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 186,
     "gmp_extremes": {
       "opening": 23.29,
-      "highest": 28.77,
+      "highest": 32.42,
       "lowest": 23.29,
       "frozen": false
     }
@@ -661,7 +661,7 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 44,
+    "last_gmp": 49,
     "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 40
@@ -681,11 +681,11 @@
   "Gujarat Victory Forging": {
     "gmp_extremes": {
       "opening": 6.58,
-      "highest": 11.18,
+      "highest": 12.5,
       "lowest": 6.58,
       "frozen": false
     },
-    "last_gmp": 17,
+    "last_gmp": 19,
     "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 10
