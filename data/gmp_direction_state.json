@@ -601,8 +601,8 @@
       "lowest": 3.17,
       "frozen": false
     },
-    "last_gmp": 20,
-    "last_direction": "flat",
+    "last_gmp": 24,
+    "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 20
   },
@@ -643,13 +643,13 @@
     "prev_day_close_gmp": 0
   },
   "Encube Ethicals": {
-    "last_gmp": 184,
-    "last_direction": "down",
+    "last_gmp": 189,
+    "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 186,
     "gmp_extremes": {
       "opening": 23.29,
-      "highest": 28.31,
+      "highest": 28.77,
       "lowest": 23.29,
       "frozen": false
     }
@@ -661,8 +661,8 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 40,
-    "last_direction": "flat",
+    "last_gmp": 44,
+    "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 40
   },
@@ -681,12 +681,12 @@
   "Gujarat Victory Forging": {
     "gmp_extremes": {
       "opening": 6.58,
-      "highest": 6.58,
+      "highest": 11.18,
       "lowest": 6.58,
       "frozen": false
     },
-    "last_gmp": 10,
-    "last_direction": "flat",
+    "last_gmp": 17,
+    "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 10
   },
@@ -712,10 +712,14 @@
   },
   "Milestone Gears": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 9.01,
+      "highest": 9.01,
+      "lowest": 9.01,
       "frozen": false
-    }
+    },
+    "last_gmp": 20,
+    "last_direction": null,
+    "last_seen_day": "2026-12-03",
+    "prev_day_close_gmp": null
   }
 }
