@@ -621,12 +621,12 @@
   "Matangi Rubber": {
     "gmp_extremes": {
       "opening": 12.21,
-      "highest": 22.09,
+      "highest": 23.26,
       "lowest": 12.21,
       "frozen": false
     },
-    "last_gmp": 38,
-    "last_direction": "flat",
+    "last_gmp": 40,
+    "last_direction": "up",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 38
   },
@@ -643,8 +643,8 @@
     "prev_day_close_gmp": 0
   },
   "Encube Ethicals": {
-    "last_gmp": 186,
-    "last_direction": "flat",
+    "last_gmp": 184,
+    "last_direction": "down",
     "last_seen_day": "2026-12-03",
     "prev_day_close_gmp": 186,
     "gmp_extremes": {
@@ -692,9 +692,9 @@
   },
   "Mehta Hitech": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 10.0,
+      "highest": 10.0,
+      "lowest": 10.0,
       "frozen": false
     },
     "last_gmp": 24,
@@ -703,6 +703,14 @@
     "prev_day_close_gmp": 24
   },
   "InCred Holdings": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Milestone Gears": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
