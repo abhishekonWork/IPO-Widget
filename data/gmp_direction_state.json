@@ -625,8 +625,8 @@
       "lowest": 12.21,
       "frozen": false
     },
-    "last_gmp": 30,
-    "last_direction": "flat",
+    "last_gmp": 26,
+    "last_direction": "down",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 30
   },
@@ -643,8 +643,8 @@
     "prev_day_close_gmp": 0
   },
   "Encube Ethicals": {
-    "last_gmp": 230,
-    "last_direction": "up",
+    "last_gmp": 225,
+    "last_direction": "down",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 207,
     "gmp_extremes": {
@@ -661,7 +661,7 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 29,
+    "last_gmp": 30,
     "last_direction": "up",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 35
