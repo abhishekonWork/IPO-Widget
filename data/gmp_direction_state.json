@@ -601,8 +601,8 @@
       "lowest": 3.17,
       "frozen": false
     },
-    "last_gmp": 15,
-    "last_direction": "down",
+    "last_gmp": 16,
+    "last_direction": "up",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 26
   },
@@ -649,7 +649,7 @@
     "prev_day_close_gmp": 207,
     "gmp_extremes": {
       "opening": 23.29,
-      "highest": 34.7,
+      "highest": 34.78,
       "lowest": 23.29,
       "frozen": false
     }
@@ -661,15 +661,15 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 28,
-    "last_direction": "down",
+    "last_gmp": 29,
+    "last_direction": "up",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 35
   },
   "Travelstack Tech": {
     "gmp_extremes": {
       "opening": 1.14,
-      "highest": 1.14,
+      "highest": 1.43,
       "lowest": 1.14,
       "frozen": false
     },
@@ -718,10 +718,10 @@
     "gmp_extremes": {
       "opening": 9.01,
       "highest": 9.01,
-      "lowest": 6.76,
+      "lowest": 5.86,
       "frozen": false
     },
-    "last_gmp": 15,
+    "last_gmp": 13,
     "last_direction": "down",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 20
