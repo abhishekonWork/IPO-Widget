@@ -601,8 +601,8 @@
       "lowest": 3.17,
       "frozen": false
     },
-    "last_gmp": 16,
-    "last_direction": "up",
+    "last_gmp": 15,
+    "last_direction": "down",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 26
   },
@@ -643,7 +643,7 @@
     "prev_day_close_gmp": 0
   },
   "Encube Ethicals": {
-    "last_gmp": 225,
+    "last_gmp": 215,
     "last_direction": "down",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 207,
@@ -693,11 +693,11 @@
   "Mehta Hitech": {
     "gmp_extremes": {
       "opening": 10.0,
-      "highest": 11.67,
+      "highest": 12.5,
       "lowest": 10.0,
       "frozen": false
     },
-    "last_gmp": 28,
+    "last_gmp": 30,
     "last_direction": "up",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": 24
@@ -706,10 +706,10 @@
     "gmp_extremes": {
       "opening": 5.19,
       "highest": 5.19,
-      "lowest": 3.85,
+      "lowest": 3.08,
       "frozen": false
     },
-    "last_gmp": 5,
+    "last_gmp": 4,
     "last_direction": "down",
     "last_seen_day": "2026-12-04",
     "prev_day_close_gmp": null
