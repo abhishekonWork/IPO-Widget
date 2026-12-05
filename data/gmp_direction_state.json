@@ -598,11 +598,11 @@
     "gmp_extremes": {
       "opening": 19.03,
       "highest": 19.03,
-      "lowest": 3.17,
+      "lowest": 2.75,
       "frozen": false
     },
-    "last_gmp": 15,
-    "last_direction": "flat",
+    "last_gmp": 13,
+    "last_direction": "down",
     "last_seen_day": "2026-12-05",
     "prev_day_close_gmp": 15
   },
@@ -625,8 +625,8 @@
       "lowest": 11.63,
       "frozen": false
     },
-    "last_gmp": 20,
-    "last_direction": "down",
+    "last_gmp": 22,
+    "last_direction": "up",
     "last_seen_day": "2026-12-05",
     "prev_day_close_gmp": 23
   },
@@ -661,8 +661,8 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 33,
-    "last_direction": "up",
+    "last_gmp": 32,
+    "last_direction": "down",
     "last_seen_day": "2026-12-05",
     "prev_day_close_gmp": 28
   },
@@ -718,20 +718,24 @@
     "gmp_extremes": {
       "opening": 9.01,
       "highest": 9.01,
-      "lowest": 4.5,
+      "lowest": 3.6,
       "frozen": false
     },
-    "last_gmp": 10,
-    "last_direction": "flat",
+    "last_gmp": 8,
+    "last_direction": "down",
     "last_seen_day": "2026-12-05",
     "prev_day_close_gmp": 10
   },
   "Veritas Finance": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 1.99,
+      "highest": 1.99,
+      "lowest": 1.99,
       "frozen": false
-    }
+    },
+    "last_gmp": 7,
+    "last_direction": null,
+    "last_seen_day": "2026-12-05",
+    "prev_day_close_gmp": null
   }
 }
