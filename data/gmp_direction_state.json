@@ -753,5 +753,17 @@
       "lowest": null,
       "frozen": false
     }
+  },
+  "OYO": {
+    "last_gmp": 1,
+    "last_direction": null,
+    "last_seen_day": "2026-12-07",
+    "prev_day_close_gmp": null,
+    "gmp_extremes": {
+      "opening": 9.62,
+      "highest": 9.62,
+      "lowest": 9.62,
+      "frozen": false
+    }
   }
 }
