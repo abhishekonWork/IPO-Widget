@@ -585,7 +585,7 @@
   "Foodlink F&B Holdings": {
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 1,
     "gmp_extremes": {
       "opening": 6.28,
@@ -603,7 +603,7 @@
     },
     "last_gmp": 14,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 14
   },
   "Monomark Engineering": {
@@ -615,7 +615,7 @@
     },
     "last_gmp": 18,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 18
   },
   "Matangi Rubber": {
@@ -626,9 +626,9 @@
       "frozen": false
     },
     "last_gmp": 12,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-06",
-    "prev_day_close_gmp": 17
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-07",
+    "prev_day_close_gmp": 12
   },
   "Swara Baby Products": {
     "gmp_extremes": {
@@ -639,14 +639,14 @@
     },
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
     "last_gmp": 220,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-06",
-    "prev_day_close_gmp": 228,
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-07",
+    "prev_day_close_gmp": 220,
     "gmp_extremes": {
       "opening": 23.29,
       "highest": 35.01,
@@ -663,7 +663,7 @@
     },
     "last_gmp": 32,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 32
   },
   "Travelstack Tech": {
@@ -675,7 +675,7 @@
     },
     "last_gmp": 2,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 2
   },
   "Gujarat Victory Forging": {
@@ -687,7 +687,7 @@
     },
     "last_gmp": 17,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 17
   },
   "Mehta Hitech": {
@@ -699,7 +699,7 @@
     },
     "last_gmp": 29,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 29
   },
   "InCred Holdings": {
@@ -710,9 +710,9 @@
       "frozen": false
     },
     "last_gmp": 2,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-06",
-    "prev_day_close_gmp": 3
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-07",
+    "prev_day_close_gmp": 2
   },
   "Milestone Gears": {
     "gmp_extremes": {
@@ -723,7 +723,7 @@
     },
     "last_gmp": 4,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-06",
+    "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 4
   },
   "Veritas Finance": {
@@ -734,9 +734,9 @@
       "frozen": false
     },
     "last_gmp": 5,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-06",
-    "prev_day_close_gmp": 7
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-07",
+    "prev_day_close_gmp": 5
   },
   "Social Worth Technologies": {
     "gmp_extremes": {
