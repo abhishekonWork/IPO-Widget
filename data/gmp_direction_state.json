@@ -643,13 +643,13 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 233,
+    "last_gmp": 234,
     "last_direction": "up",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 220,
     "gmp_extremes": {
       "opening": 23.29,
-      "highest": 35.46,
+      "highest": 35.62,
       "lowest": 23.29,
       "frozen": false
     }
@@ -661,8 +661,8 @@
       "lowest": 4.05,
       "frozen": false
     },
-    "last_gmp": 29,
-    "last_direction": "down",
+    "last_gmp": 30,
+    "last_direction": "up",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 32
   },
@@ -721,8 +721,8 @@
       "lowest": 1.8,
       "frozen": false
     },
-    "last_gmp": 4,
-    "last_direction": "flat",
+    "last_gmp": 5,
+    "last_direction": "up",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 4
   },
@@ -741,12 +741,12 @@
   "Social Worth Technologies": {
     "gmp_extremes": {
       "opening": 3.35,
-      "highest": 3.35,
+      "highest": 5.31,
       "lowest": 3.35,
       "frozen": false
     },
-    "last_gmp": 6,
-    "last_direction": null,
+    "last_gmp": 9,
+    "last_direction": "up",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": null
   },
