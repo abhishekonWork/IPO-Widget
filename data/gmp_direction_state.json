@@ -613,8 +613,8 @@
       "lowest": 23.08,
       "frozen": false
     },
-    "last_gmp": 18,
-    "last_direction": "flat",
+    "last_gmp": 16,
+    "last_direction": "down",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 18
   },
@@ -643,7 +643,7 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 220,
+    "last_gmp": 230,
     "last_direction": "up",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 220,
