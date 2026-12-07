@@ -601,8 +601,8 @@
       "lowest": 2.75,
       "frozen": false
     },
-    "last_gmp": 14,
-    "last_direction": "flat",
+    "last_gmp": 13,
+    "last_direction": "down",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 14
   },
@@ -625,8 +625,8 @@
       "lowest": 6.98,
       "frozen": false
     },
-    "last_gmp": 14,
-    "last_direction": "up",
+    "last_gmp": 13,
+    "last_direction": "down",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 12
   },
@@ -643,8 +643,8 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 210,
-    "last_direction": "down",
+    "last_gmp": 220,
+    "last_direction": "up",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 220,
     "gmp_extremes": {
@@ -685,7 +685,7 @@
       "lowest": 6.58,
       "frozen": false
     },
-    "last_gmp": 15,
+    "last_gmp": 13,
     "last_direction": "down",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": 17
@@ -753,14 +753,14 @@
       "lowest": 5.45,
       "frozen": false
     },
-    "last_gmp": 23,
-    "last_direction": "down",
+    "last_gmp": 26,
+    "last_direction": "up",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": null
   },
   "OYO": {
-    "last_gmp": 1,
-    "last_direction": "up",
+    "last_gmp": 0,
+    "last_direction": "down",
     "last_seen_day": "2026-12-07",
     "prev_day_close_gmp": null,
     "gmp_extremes": {
