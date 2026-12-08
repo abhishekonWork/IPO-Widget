@@ -598,10 +598,10 @@
     "gmp_extremes": {
       "opening": 19.03,
       "highest": 19.03,
-      "lowest": 0.63,
+      "lowest": 0.53,
       "frozen": false
     },
-    "last_gmp": 3,
+    "last_gmp": 2,
     "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 7
@@ -643,7 +643,7 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 234,
+    "last_gmp": 231,
     "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 239,
@@ -658,10 +658,10 @@
     "gmp_extremes": {
       "opening": 12.46,
       "highest": 12.46,
-      "lowest": 1.56,
+      "lowest": 0.78,
       "frozen": false
     },
-    "last_gmp": 10,
+    "last_gmp": 5,
     "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 14
@@ -682,10 +682,10 @@
     "gmp_extremes": {
       "opening": 6.58,
       "highest": 13.82,
-      "lowest": 4.61,
+      "lowest": 1.32,
       "frozen": false
     },
-    "last_gmp": 7,
+    "last_gmp": 2,
     "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 8
@@ -697,7 +697,7 @@
       "lowest": 10.0,
       "frozen": false
     },
-    "last_gmp": 27,
+    "last_gmp": 25,
     "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 28
@@ -706,7 +706,7 @@
     "gmp_extremes": {
       "opening": 5.19,
       "highest": 5.19,
-      "lowest": 1.92,
+      "lowest": 1.54,
       "frozen": false
     },
     "last_gmp": 2,
@@ -777,11 +777,11 @@
   "Atomberg Technologies": {
     "gmp_extremes": {
       "opening": 11.81,
-      "highest": 12.8,
+      "highest": 13.39,
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 16,
+    "last_gmp": 17,
     "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": null
