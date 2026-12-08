@@ -694,10 +694,10 @@
     "gmp_extremes": {
       "opening": 10.0,
       "highest": 12.5,
-      "lowest": 10.0,
+      "lowest": 9.58,
       "frozen": false
     },
-    "last_gmp": 25,
+    "last_gmp": 23,
     "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 28
@@ -753,7 +753,7 @@
   "Lalbaba Engineering": {
     "gmp_extremes": {
       "opening": 10.66,
-      "highest": 11.85,
+      "highest": 11.97,
       "lowest": 5.21,
       "frozen": false
     },
@@ -770,7 +770,7 @@
     "gmp_extremes": {
       "opening": 9.62,
       "highest": 9.62,
-      "lowest": 3.08,
+      "lowest": 2.31,
       "frozen": false
     }
   },
