@@ -601,8 +601,8 @@
       "lowest": 0.42,
       "frozen": false
     },
-    "last_gmp": 2,
-    "last_direction": "down",
+    "last_gmp": 5,
+    "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 7
   },
@@ -661,8 +661,8 @@
       "lowest": 0.78,
       "frozen": false
     },
-    "last_gmp": 9,
-    "last_direction": "up",
+    "last_gmp": 6,
+    "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 14
   },
@@ -770,7 +770,7 @@
     "gmp_extremes": {
       "opening": 9.62,
       "highest": 9.62,
-      "lowest": 3.85,
+      "lowest": 3.08,
       "frozen": false
     }
   },
@@ -781,7 +781,7 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 22,
+    "last_gmp": 18,
     "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": null
