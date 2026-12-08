@@ -613,7 +613,7 @@
       "lowest": 15.38,
       "frozen": false
     },
-    "last_gmp": 13,
+    "last_gmp": 14,
     "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 10
@@ -753,11 +753,11 @@
   "Lalbaba Engineering": {
     "gmp_extremes": {
       "opening": 10.66,
-      "highest": 11.14,
+      "highest": 11.61,
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 47,
+    "last_gmp": 49,
     "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 29
@@ -777,11 +777,11 @@
   "Atomberg Technologies": {
     "gmp_extremes": {
       "opening": 11.81,
-      "highest": 19.29,
+      "highest": 19.69,
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 24,
+    "last_gmp": 25,
     "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": null
