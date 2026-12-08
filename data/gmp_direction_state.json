@@ -543,7 +543,7 @@
     },
     "last_gmp": 8,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-01",
+    "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 8
   },
   "M.K.Sons Fine Jewels": {
@@ -567,13 +567,13 @@
     },
     "last_gmp": 17,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-03",
+    "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 17
   },
   "Mahanadi Coalfields": {
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-03",
+    "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 0,
     "gmp_extremes": {
       "opening": 4.23,
@@ -585,7 +585,7 @@
   "Foodlink F&B Holdings": {
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-07",
+    "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 1,
     "gmp_extremes": {
       "opening": 6.28,
@@ -637,8 +637,8 @@
       "lowest": 0.18,
       "frozen": false
     },
-    "last_gmp": 1,
-    "last_direction": "flat",
+    "last_gmp": 0,
+    "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 1
   },
@@ -682,11 +682,11 @@
     "gmp_extremes": {
       "opening": 6.58,
       "highest": 13.82,
-      "lowest": 5.26,
+      "lowest": 4.61,
       "frozen": false
     },
-    "last_gmp": 8,
-    "last_direction": "flat",
+    "last_gmp": 7,
+    "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 8
   },
@@ -776,10 +776,14 @@
   },
   "Atomberg Technologies": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 11.81,
+      "highest": 11.81,
+      "lowest": 11.81,
       "frozen": false
-    }
+    },
+    "last_gmp": 15,
+    "last_direction": null,
+    "last_seen_day": "2026-12-08",
+    "prev_day_close_gmp": null
   }
 }
