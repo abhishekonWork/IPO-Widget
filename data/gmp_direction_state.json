@@ -601,8 +601,8 @@
       "lowest": 0.42,
       "frozen": false
     },
-    "last_gmp": 5,
-    "last_direction": "up",
+    "last_gmp": 4,
+    "last_direction": "down",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 7
   },
@@ -643,7 +643,7 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 234,
+    "last_gmp": 235,
     "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 239,
@@ -757,7 +757,7 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 33,
+    "last_gmp": 34,
     "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 29
@@ -781,9 +781,17 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 18,
-    "last_direction": "down",
+    "last_gmp": 19,
+    "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": null
+  },
+  "Svatantra Microfin": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
   }
 }
