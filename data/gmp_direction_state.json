@@ -643,7 +643,7 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 232,
+    "last_gmp": 233,
     "last_direction": "up",
     "last_seen_day": "2026-12-08",
     "prev_day_close_gmp": 239,
@@ -777,7 +777,7 @@
   "Atomberg Technologies": {
     "gmp_extremes": {
       "opening": 11.81,
-      "highest": 19.69,
+      "highest": 20.08,
       "lowest": 11.02,
       "frozen": false
     },
