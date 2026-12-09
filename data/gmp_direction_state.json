@@ -643,7 +643,7 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 223,
+    "last_gmp": 224,
     "last_direction": "up",
     "last_seen_day": "2026-12-09",
     "prev_day_close_gmp": 233,
@@ -753,11 +753,11 @@
   "Lalbaba Engineering": {
     "gmp_extremes": {
       "opening": 10.66,
-      "highest": 15.64,
+      "highest": 18.96,
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 66,
+    "last_gmp": 80,
     "last_direction": "up",
     "last_seen_day": "2026-12-09",
     "prev_day_close_gmp": 50
@@ -777,11 +777,11 @@
   "Atomberg Technologies": {
     "gmp_extremes": {
       "opening": 11.81,
-      "highest": 21.26,
+      "highest": 22.05,
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 27,
+    "last_gmp": 28,
     "last_direction": "up",
     "last_seen_day": "2026-12-09",
     "prev_day_close_gmp": 25
