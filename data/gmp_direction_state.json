@@ -643,8 +643,8 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 229,
-    "last_direction": "up",
+    "last_gmp": 228,
+    "last_direction": "down",
     "last_seen_day": "2026-12-09",
     "prev_day_close_gmp": 233,
     "gmp_extremes": {
@@ -682,10 +682,10 @@
     "gmp_extremes": {
       "opening": 6.58,
       "highest": 13.82,
-      "lowest": 1.32,
+      "lowest": 0.66,
       "frozen": false
     },
-    "last_gmp": 3,
+    "last_gmp": 1,
     "last_direction": "down",
     "last_seen_day": "2026-12-09",
     "prev_day_close_gmp": 5
@@ -753,12 +753,12 @@
   "Lalbaba Engineering": {
     "gmp_extremes": {
       "opening": 10.66,
-      "highest": 11.97,
+      "highest": 15.17,
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 50,
-    "last_direction": "flat",
+    "last_gmp": 64,
+    "last_direction": "up",
     "last_seen_day": "2026-12-09",
     "prev_day_close_gmp": 50
   },
@@ -781,8 +781,8 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 26,
-    "last_direction": "up",
+    "last_gmp": 25,
+    "last_direction": "down",
     "last_seen_day": "2026-12-09",
     "prev_day_close_gmp": 25
   },
