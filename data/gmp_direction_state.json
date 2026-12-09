@@ -643,8 +643,8 @@
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
-    "last_gmp": 224,
-    "last_direction": "down",
+    "last_gmp": 228,
+    "last_direction": "up",
     "last_seen_day": "2026-12-09",
     "prev_day_close_gmp": 233,
     "gmp_extremes": {
