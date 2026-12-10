@@ -601,8 +601,8 @@
       "lowest": 0.42,
       "frozen": false
     },
-    "last_gmp": 15,
-    "last_direction": "up",
+    "last_gmp": 13,
+    "last_direction": "down",
     "last_seen_day": "2026-12-10",
     "prev_day_close_gmp": 3
   },
@@ -777,7 +777,7 @@
   "Atomberg Technologies": {
     "gmp_extremes": {
       "opening": 11.81,
-      "highest": 29.92,
+      "highest": 30.31,
       "lowest": 11.02,
       "frozen": false
     },
