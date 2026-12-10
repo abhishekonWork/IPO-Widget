@@ -777,12 +777,12 @@
   "Atomberg Technologies": {
     "gmp_extremes": {
       "opening": 11.81,
-      "highest": 27.56,
+      "highest": 28.35,
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 34,
-    "last_direction": "down",
+    "last_gmp": 36,
+    "last_direction": "up",
     "last_seen_day": "2026-12-10",
     "prev_day_close_gmp": 29
   },
