@@ -601,8 +601,8 @@
       "lowest": 0.42,
       "frozen": false
     },
-    "last_gmp": 13,
-    "last_direction": "up",
+    "last_gmp": 11,
+    "last_direction": "down",
     "last_seen_day": "2026-12-10",
     "prev_day_close_gmp": 3
   },
@@ -661,8 +661,8 @@
       "lowest": 0.62,
       "frozen": false
     },
-    "last_gmp": 13,
-    "last_direction": "up",
+    "last_gmp": 10,
+    "last_direction": "down",
     "last_seen_day": "2026-12-10",
     "prev_day_close_gmp": 5
   },
@@ -706,11 +706,11 @@
     "gmp_extremes": {
       "opening": 5.19,
       "highest": 5.19,
-      "lowest": 1.54,
+      "lowest": 0.96,
       "frozen": false
     },
-    "last_gmp": 2,
-    "last_direction": "flat",
+    "last_gmp": 1,
+    "last_direction": "down",
     "last_seen_day": "2026-12-10",
     "prev_day_close_gmp": 2
   },
@@ -742,10 +742,10 @@
     "gmp_extremes": {
       "opening": 3.35,
       "highest": 5.31,
-      "lowest": 1.68,
+      "lowest": 1.12,
       "frozen": false
     },
-    "last_gmp": 3,
+    "last_gmp": 2,
     "last_direction": "down",
     "last_seen_day": "2026-12-10",
     "prev_day_close_gmp": 7
@@ -781,8 +781,8 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 35,
-    "last_direction": "up",
+    "last_gmp": 34,
+    "last_direction": "down",
     "last_seen_day": "2026-12-10",
     "prev_day_close_gmp": 29
   },
