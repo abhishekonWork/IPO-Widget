@@ -706,11 +706,11 @@
     "gmp_extremes": {
       "opening": 5.19,
       "highest": 5.19,
-      "lowest": 0.96,
+      "lowest": 0.38,
       "frozen": false
     },
-    "last_gmp": 1,
-    "last_direction": "flat",
+    "last_gmp": 0,
+    "last_direction": "down",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 1
   },
@@ -753,11 +753,11 @@
   "Lalbaba Engineering": {
     "gmp_extremes": {
       "opening": 10.66,
-      "highest": 19.91,
+      "highest": 20.14,
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 82,
+    "last_gmp": 85,
     "last_direction": "up",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 83
@@ -777,11 +777,11 @@
   "Atomberg Technologies": {
     "gmp_extremes": {
       "opening": 11.81,
-      "highest": 32.28,
+      "highest": 35.43,
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 41,
+    "last_gmp": 45,
     "last_direction": "up",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 40
@@ -819,6 +819,14 @@
     }
   },
   "Anjali Labtech": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Hotel Polo Towers": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
