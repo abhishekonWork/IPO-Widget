@@ -567,13 +567,13 @@
     },
     "last_gmp": 17,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 17
   },
   "Mahanadi Coalfields": {
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 0,
     "gmp_extremes": {
       "opening": 4.23,
@@ -585,7 +585,7 @@
   "Foodlink F&B Holdings": {
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 1,
     "gmp_extremes": {
       "opening": 6.28,
@@ -602,9 +602,9 @@
       "frozen": false
     },
     "last_gmp": 12,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-10",
-    "prev_day_close_gmp": 3
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": 12
   },
   "Monomark Engineering": {
     "gmp_extremes": {
@@ -615,7 +615,7 @@
     },
     "last_gmp": 12,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 12
   },
   "Matangi Rubber": {
@@ -627,7 +627,7 @@
     },
     "last_gmp": 13,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 13
   },
   "Swara Baby Products": {
@@ -639,13 +639,13 @@
     },
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
     "last_gmp": 213,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 213,
     "gmp_extremes": {
       "opening": 23.29,
@@ -662,9 +662,9 @@
       "frozen": false
     },
     "last_gmp": 14,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-10",
-    "prev_day_close_gmp": 5
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": 14
   },
   "Travelstack Tech": {
     "gmp_extremes": {
@@ -687,7 +687,7 @@
     },
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 0
   },
   "Mehta Hitech": {
@@ -698,9 +698,9 @@
       "frozen": false
     },
     "last_gmp": 21,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-10",
-    "prev_day_close_gmp": 24
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": 21
   },
   "InCred Holdings": {
     "gmp_extremes": {
@@ -710,9 +710,9 @@
       "frozen": false
     },
     "last_gmp": 1,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-10",
-    "prev_day_close_gmp": 2
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": 1
   },
   "Milestone Gears": {
     "gmp_extremes": {
@@ -722,9 +722,9 @@
       "frozen": false
     },
     "last_gmp": 1,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-10",
-    "prev_day_close_gmp": 5
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": 1
   },
   "Veritas Finance": {
     "gmp_extremes": {
@@ -735,7 +735,7 @@
     },
     "last_gmp": 3,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 3
   },
   "Social Worth Technologies": {
@@ -746,9 +746,9 @@
       "frozen": false
     },
     "last_gmp": 2,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-10",
-    "prev_day_close_gmp": 7
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": 2
   },
   "Lalbaba Engineering": {
     "gmp_extremes": {
@@ -758,14 +758,14 @@
       "frozen": false
     },
     "last_gmp": 83,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-10",
-    "prev_day_close_gmp": 65
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": 83
   },
   "OYO": {
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-10",
+    "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 0,
     "gmp_extremes": {
       "opening": 9.62,
@@ -782,9 +782,9 @@
       "frozen": false
     },
     "last_gmp": 40,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-10",
-    "prev_day_close_gmp": 29
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": 40
   },
   "Svatantra Microfin": {
     "gmp_extremes": {
