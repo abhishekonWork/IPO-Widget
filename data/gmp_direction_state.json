@@ -745,7 +745,7 @@
       "lowest": 1.12,
       "frozen": false
     },
-    "last_gmp": 4,
+    "last_gmp": 5,
     "last_direction": "up",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 2
@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 83,
-    "last_direction": "down",
+    "last_gmp": 84,
+    "last_direction": "up",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 83
   },
@@ -777,22 +777,26 @@
   "Atomberg Technologies": {
     "gmp_extremes": {
       "opening": 11.81,
-      "highest": 39.57,
+      "highest": 41.34,
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 50,
+    "last_gmp": 52,
     "last_direction": "up",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 40
   },
   "Svatantra Microfin": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 5.45,
+      "highest": 5.45,
+      "lowest": 5.45,
       "frozen": false
-    }
+    },
+    "last_gmp": 6,
+    "last_direction": null,
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": null
   },
   "Appl Containers": {
     "gmp_extremes": {
@@ -804,11 +808,15 @@
   },
   "Sillverton Industries": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 8.33,
+      "highest": 8.33,
+      "lowest": 8.33,
       "frozen": false
-    }
+    },
+    "last_gmp": 6,
+    "last_direction": null,
+    "last_seen_day": "2026-12-11",
+    "prev_day_close_gmp": null
   },
   "NDR InvIT Trust InvIT": {
     "gmp_extremes": {
