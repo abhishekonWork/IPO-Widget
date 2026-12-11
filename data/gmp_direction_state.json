@@ -793,5 +793,21 @@
       "lowest": null,
       "frozen": false
     }
+  },
+  "Appl Containers": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Sillverton Industries": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
   }
 }
