@@ -781,8 +781,8 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 40,
-    "last_direction": "flat",
+    "last_gmp": 37,
+    "last_direction": "down",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 40
   },
@@ -803,6 +803,22 @@
     }
   },
   "Sillverton Industries": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "NDR InvIT Trust InvIT": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Anjali Labtech": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
