@@ -745,8 +745,8 @@
       "lowest": 1.12,
       "frozen": false
     },
-    "last_gmp": 5,
-    "last_direction": "up",
+    "last_gmp": 4,
+    "last_direction": "down",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": 2
   },
@@ -809,12 +809,12 @@
   "Sillverton Industries": {
     "gmp_extremes": {
       "opening": 8.33,
-      "highest": 8.33,
+      "highest": 13.89,
       "lowest": 8.33,
       "frozen": false
     },
-    "last_gmp": 6,
-    "last_direction": null,
+    "last_gmp": 10,
+    "last_direction": "up",
     "last_seen_day": "2026-12-11",
     "prev_day_close_gmp": null
   },
