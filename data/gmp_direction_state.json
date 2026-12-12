@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 80,
-    "last_direction": "flat",
+    "last_gmp": 81,
+    "last_direction": "up",
     "last_seen_day": "2026-12-12",
     "prev_day_close_gmp": 80
   },
@@ -813,8 +813,8 @@
       "lowest": 8.33,
       "frozen": false
     },
-    "last_gmp": 10,
-    "last_direction": "flat",
+    "last_gmp": 7,
+    "last_direction": "down",
     "last_seen_day": "2026-12-12",
     "prev_day_close_gmp": 10
   },
@@ -835,6 +835,14 @@
     }
   },
   "Hotel Polo Towers": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Ujin Pharma": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
