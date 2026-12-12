@@ -781,8 +781,8 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 58,
-    "last_direction": "down",
+    "last_gmp": 63,
+    "last_direction": "up",
     "last_seen_day": "2026-12-12",
     "prev_day_close_gmp": 50
   },
@@ -801,12 +801,12 @@
   "Appl Containers": {
     "gmp_extremes": {
       "opening": 1.83,
-      "highest": 1.83,
+      "highest": 2.2,
       "lowest": 1.83,
       "frozen": false
     },
-    "last_gmp": 15,
-    "last_direction": null,
+    "last_gmp": 18,
+    "last_direction": "up",
     "last_seen_day": "2026-12-12",
     "prev_day_close_gmp": null
   },
@@ -860,6 +860,10 @@
       "highest": null,
       "lowest": null,
       "frozen": false
-    }
+    },
+    "last_gmp": 60,
+    "last_direction": null,
+    "last_seen_day": "2026-12-12",
+    "prev_day_close_gmp": null
   }
 }
