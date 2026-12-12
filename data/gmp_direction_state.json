@@ -781,7 +781,7 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 61,
+    "last_gmp": 58,
     "last_direction": "down",
     "last_seen_day": "2026-12-12",
     "prev_day_close_gmp": 50
@@ -800,11 +800,15 @@
   },
   "Appl Containers": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 1.83,
+      "highest": 1.83,
+      "lowest": 1.83,
       "frozen": false
-    }
+    },
+    "last_gmp": 15,
+    "last_direction": null,
+    "last_seen_day": "2026-12-12",
+    "prev_day_close_gmp": null
   },
   "Sillverton Industries": {
     "gmp_extremes": {
@@ -843,6 +847,14 @@
     }
   },
   "Ujin Pharma": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Carlsberg India": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
