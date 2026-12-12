@@ -790,11 +790,11 @@
     "gmp_extremes": {
       "opening": 5.45,
       "highest": 5.45,
-      "lowest": 5.45,
+      "lowest": 4.55,
       "frozen": false
     },
-    "last_gmp": 6,
-    "last_direction": "flat",
+    "last_gmp": 5,
+    "last_direction": "down",
     "last_seen_day": "2026-12-12",
     "prev_day_close_gmp": 6
   },
