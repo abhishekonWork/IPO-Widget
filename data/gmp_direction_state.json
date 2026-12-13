@@ -745,8 +745,8 @@
       "lowest": 1.12,
       "frozen": false
     },
-    "last_gmp": 4,
-    "last_direction": "flat",
+    "last_gmp": 5,
+    "last_direction": "up",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 4
   },
@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 83,
-    "last_direction": "flat",
+    "last_gmp": 82,
+    "last_direction": "down",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 83
   },
@@ -789,12 +789,12 @@
   "Svatantra Microfin": {
     "gmp_extremes": {
       "opening": 5.45,
-      "highest": 5.45,
+      "highest": 7.27,
       "lowest": 4.55,
       "frozen": false
     },
-    "last_gmp": 5,
-    "last_direction": "flat",
+    "last_gmp": 8,
+    "last_direction": "up",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 5
   },
