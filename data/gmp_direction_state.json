@@ -721,8 +721,8 @@
       "lowest": 0.23,
       "frozen": false
     },
-    "last_gmp": 2,
-    "last_direction": "flat",
+    "last_gmp": 3,
+    "last_direction": "up",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 2
   },
@@ -745,8 +745,8 @@
       "lowest": 1.12,
       "frozen": false
     },
-    "last_gmp": 5,
-    "last_direction": "up",
+    "last_gmp": 4,
+    "last_direction": "down",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 4
   },
@@ -757,7 +757,7 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 82,
+    "last_gmp": 80,
     "last_direction": "down",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 83
@@ -781,19 +781,19 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 60,
-    "last_direction": "flat",
+    "last_gmp": 61,
+    "last_direction": "up",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 60
   },
   "Svatantra Microfin": {
     "gmp_extremes": {
       "opening": 5.45,
-      "highest": 7.27,
+      "highest": 8.18,
       "lowest": 4.55,
       "frozen": false
     },
-    "last_gmp": 8,
+    "last_gmp": 9,
     "last_direction": "up",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 5
@@ -861,8 +861,8 @@
       "lowest": null,
       "frozen": false
     },
-    "last_gmp": 105,
-    "last_direction": "down",
+    "last_gmp": 112,
+    "last_direction": "up",
     "last_seen_day": "2026-12-13",
     "prev_day_close_gmp": 111
   }
