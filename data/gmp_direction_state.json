@@ -742,10 +742,10 @@
     "gmp_extremes": {
       "opening": 3.35,
       "highest": 5.31,
-      "lowest": 1.12,
+      "lowest": 0.98,
       "frozen": false
     },
-    "last_gmp": 2,
+    "last_gmp": 1,
     "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 6
@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 90,
-    "last_direction": "up",
+    "last_gmp": 87,
+    "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 82
   },
@@ -852,11 +852,15 @@
   },
   "Ujin Pharma": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 3.27,
+      "highest": 3.27,
+      "lowest": 3.27,
       "frozen": false
-    }
+    },
+    "last_gmp": 5,
+    "last_direction": null,
+    "last_seen_day": "2026-12-14",
+    "prev_day_close_gmp": null
   },
   "Carlsberg India": {
     "gmp_extremes": {
