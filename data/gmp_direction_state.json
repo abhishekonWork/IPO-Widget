@@ -585,7 +585,7 @@
   "Foodlink F&B Holdings": {
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 1,
     "gmp_extremes": {
       "opening": 6.28,
@@ -603,7 +603,7 @@
     },
     "last_gmp": 12,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 12
   },
   "Monomark Engineering": {
@@ -615,7 +615,7 @@
     },
     "last_gmp": 12,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 12
   },
   "Matangi Rubber": {
@@ -627,7 +627,7 @@
     },
     "last_gmp": 13,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 13
   },
   "Swara Baby Products": {
@@ -639,13 +639,13 @@
     },
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
     "last_gmp": 213,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 213,
     "gmp_extremes": {
       "opening": 23.29,
@@ -663,7 +663,7 @@
     },
     "last_gmp": 14,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 14
   },
   "Travelstack Tech": {
@@ -687,7 +687,7 @@
     },
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 0
   },
   "Mehta Hitech": {
@@ -699,7 +699,7 @@
     },
     "last_gmp": 25,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 25
   },
   "InCred Holdings": {
@@ -711,7 +711,7 @@
     },
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 0
   },
   "Milestone Gears": {
@@ -722,9 +722,9 @@
       "frozen": false
     },
     "last_gmp": 8,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-13",
-    "prev_day_close_gmp": 2
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-14",
+    "prev_day_close_gmp": 8
   },
   "Veritas Finance": {
     "gmp_extremes": {
@@ -746,9 +746,9 @@
       "frozen": false
     },
     "last_gmp": 6,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-13",
-    "prev_day_close_gmp": 4
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-14",
+    "prev_day_close_gmp": 6
   },
   "Lalbaba Engineering": {
     "gmp_extremes": {
@@ -758,14 +758,14 @@
       "frozen": false
     },
     "last_gmp": 82,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-13",
-    "prev_day_close_gmp": 83
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-14",
+    "prev_day_close_gmp": 82
   },
   "OYO": {
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 0,
     "gmp_extremes": {
       "opening": 9.62,
@@ -782,9 +782,9 @@
       "frozen": false
     },
     "last_gmp": 65,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-13",
-    "prev_day_close_gmp": 60
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-14",
+    "prev_day_close_gmp": 65
   },
   "Svatantra Microfin": {
     "gmp_extremes": {
@@ -794,9 +794,9 @@
       "frozen": false
     },
     "last_gmp": 9,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-13",
-    "prev_day_close_gmp": 5
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-14",
+    "prev_day_close_gmp": 9
   },
   "Appl Containers": {
     "gmp_extremes": {
@@ -807,7 +807,7 @@
     },
     "last_gmp": 18,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 18
   },
   "Sillverton Industries": {
@@ -819,7 +819,7 @@
     },
     "last_gmp": 7,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-13",
+    "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 7
   },
   "NDR InvIT Trust InvIT": {
@@ -862,8 +862,8 @@
       "frozen": false
     },
     "last_gmp": 120,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-13",
-    "prev_day_close_gmp": 111
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-14",
+    "prev_day_close_gmp": 120
   }
 }
