@@ -745,7 +745,7 @@
       "lowest": 1.12,
       "frozen": false
     },
-    "last_gmp": 4,
+    "last_gmp": 3,
     "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 6
@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 82,
-    "last_direction": "flat",
+    "last_gmp": 80,
+    "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 82
   },
@@ -781,8 +781,8 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 65,
-    "last_direction": "flat",
+    "last_gmp": 60,
+    "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 65
   },
@@ -857,12 +857,12 @@
   "Carlsberg India": {
     "gmp_extremes": {
       "opening": 28.24,
-      "highest": 28.24,
+      "highest": 28.71,
       "lowest": 28.24,
       "frozen": false
     },
-    "last_gmp": 120,
-    "last_direction": "flat",
+    "last_gmp": 122,
+    "last_direction": "up",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 120
   }
