@@ -697,8 +697,8 @@
       "lowest": 7.5,
       "frozen": false
     },
-    "last_gmp": 25,
-    "last_direction": "flat",
+    "last_gmp": 22,
+    "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 25
   },
@@ -745,7 +745,7 @@
       "lowest": 1.12,
       "frozen": false
     },
-    "last_gmp": 5,
+    "last_gmp": 4,
     "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 6
