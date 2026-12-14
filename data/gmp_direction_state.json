@@ -856,9 +856,9 @@
   },
   "Carlsberg India": {
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 28.24,
+      "highest": 28.24,
+      "lowest": 28.24,
       "frozen": false
     },
     "last_gmp": 120,
