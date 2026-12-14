@@ -697,8 +697,8 @@
       "lowest": 7.5,
       "frozen": false
     },
-    "last_gmp": 25,
-    "last_direction": "up",
+    "last_gmp": 24,
+    "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 25
   },
@@ -721,8 +721,8 @@
       "lowest": 0.23,
       "frozen": false
     },
-    "last_gmp": 8,
-    "last_direction": "flat",
+    "last_gmp": 7,
+    "last_direction": "down",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 8
   },
@@ -753,12 +753,12 @@
   "Lalbaba Engineering": {
     "gmp_extremes": {
       "opening": 10.66,
-      "highest": 22.27,
+      "highest": 24.88,
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 90,
-    "last_direction": "down",
+    "last_gmp": 105,
+    "last_direction": "up",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 82
   },
@@ -801,12 +801,12 @@
   "Appl Containers": {
     "gmp_extremes": {
       "opening": 1.83,
-      "highest": 2.2,
+      "highest": 2.93,
       "lowest": 1.83,
       "frozen": false
     },
-    "last_gmp": 18,
-    "last_direction": "flat",
+    "last_gmp": 24,
+    "last_direction": "up",
     "last_seen_day": "2026-12-14",
     "prev_day_close_gmp": 18
   },
