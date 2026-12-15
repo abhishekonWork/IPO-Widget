@@ -742,11 +742,11 @@
     "gmp_extremes": {
       "opening": 3.35,
       "highest": 5.31,
-      "lowest": 0.98,
+      "lowest": 0.56,
       "frozen": false
     },
-    "last_gmp": 2,
-    "last_direction": "flat",
+    "last_gmp": 1,
+    "last_direction": "down",
     "last_seen_day": "2026-12-15",
     "prev_day_close_gmp": 2
   },
@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 90,
-    "last_direction": "down",
+    "last_gmp": 91,
+    "last_direction": "up",
     "last_seen_day": "2026-12-15",
     "prev_day_close_gmp": 95
   },
@@ -781,8 +781,8 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 48,
-    "last_direction": "down",
+    "last_gmp": 51,
+    "last_direction": "up",
     "last_seen_day": "2026-12-15",
     "prev_day_close_gmp": 55
   },
@@ -817,8 +817,8 @@
       "lowest": 6.94,
       "frozen": false
     },
-    "last_gmp": 8,
-    "last_direction": "down",
+    "last_gmp": 10,
+    "last_direction": "up",
     "last_seen_day": "2026-12-15",
     "prev_day_close_gmp": 9
   },
@@ -833,11 +833,11 @@
   "Anjali Labtech": {
     "gmp_extremes": {
       "opening": 38.96,
-      "highest": 47.31,
+      "highest": 53.8,
       "lowest": 38.96,
       "frozen": false
     },
-    "last_gmp": 252,
+    "last_gmp": 290,
     "last_direction": "up",
     "last_seen_day": "2026-12-15",
     "prev_day_close_gmp": 203
