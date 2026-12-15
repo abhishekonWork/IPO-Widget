@@ -706,11 +706,11 @@
     "gmp_extremes": {
       "opening": 5.19,
       "highest": 5.19,
-      "lowest": 0.38,
+      "lowest": -2.31,
       "frozen": false
     },
-    "last_gmp": 0,
-    "last_direction": "flat",
+    "last_gmp": -3,
+    "last_direction": "down",
     "last_seen_day": "2026-12-15",
     "prev_day_close_gmp": 0
   },
@@ -781,7 +781,7 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 51,
+    "last_gmp": 54,
     "last_direction": "up",
     "last_seen_day": "2026-12-15",
     "prev_day_close_gmp": 55
