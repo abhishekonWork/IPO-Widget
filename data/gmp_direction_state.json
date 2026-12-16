@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 100,
-    "last_direction": "up",
+    "last_gmp": 99,
+    "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 97
   },
@@ -817,7 +817,7 @@
       "lowest": 6.94,
       "frozen": false
     },
-    "last_gmp": 9,
+    "last_gmp": 7,
     "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 10
@@ -837,7 +837,7 @@
       "lowest": 38.96,
       "frozen": false
     },
-    "last_gmp": 310,
+    "last_gmp": 303,
     "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 295
@@ -866,19 +866,27 @@
     "gmp_extremes": {
       "opening": 28.24,
       "highest": 29.41,
-      "lowest": 21.65,
+      "lowest": 20.47,
       "frozen": false
     },
-    "last_gmp": 92,
+    "last_gmp": 87,
     "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 101
   },
   "Transline Technologies": {
-    "last_gmp": 12,
-    "last_direction": null,
+    "last_gmp": 8,
+    "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": null,
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Supreet Chemicals": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
