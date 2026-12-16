@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 99,
-    "last_direction": "down",
+    "last_gmp": 102,
+    "last_direction": "up",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 97
   },
@@ -781,7 +781,7 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 53,
+    "last_gmp": 50,
     "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 57
@@ -817,7 +817,7 @@
       "lowest": 6.94,
       "frozen": false
     },
-    "last_gmp": 7,
+    "last_gmp": 6,
     "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 10
@@ -869,13 +869,13 @@
       "lowest": 20.47,
       "frozen": false
     },
-    "last_gmp": 87,
-    "last_direction": "down",
+    "last_gmp": 90,
+    "last_direction": "up",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 101
   },
   "Transline Technologies": {
-    "last_gmp": 8,
+    "last_gmp": 7,
     "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": null,
@@ -887,6 +887,14 @@
     }
   },
   "Supreet Chemicals": {
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
+  },
+  "Krishna Buildspace": {
     "gmp_extremes": {
       "opening": null,
       "highest": null,
