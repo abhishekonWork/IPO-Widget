@@ -757,8 +757,8 @@
       "lowest": 5.21,
       "frozen": false
     },
-    "last_gmp": 103,
-    "last_direction": "up",
+    "last_gmp": 98,
+    "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 97
   },
@@ -781,8 +781,8 @@
       "lowest": 11.02,
       "frozen": false
     },
-    "last_gmp": 55,
-    "last_direction": "up",
+    "last_gmp": 54,
+    "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 57
   },
@@ -801,12 +801,12 @@
   "Appl Containers": {
     "gmp_extremes": {
       "opening": 1.83,
-      "highest": 2.93,
+      "highest": 3.17,
       "lowest": 1.83,
       "frozen": false
     },
-    "last_gmp": 24,
-    "last_direction": "flat",
+    "last_gmp": 26,
+    "last_direction": "up",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 24
   },
@@ -837,8 +837,8 @@
       "lowest": 38.96,
       "frozen": false
     },
-    "last_gmp": 325,
-    "last_direction": "up",
+    "last_gmp": 310,
+    "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 295
   },
@@ -869,9 +869,21 @@
       "lowest": 22.59,
       "frozen": false
     },
-    "last_gmp": 101,
-    "last_direction": "flat",
+    "last_gmp": 97,
+    "last_direction": "down",
     "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 101
+  },
+  "Transline Technologies": {
+    "last_gmp": 12,
+    "last_direction": null,
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": null,
+    "gmp_extremes": {
+      "opening": null,
+      "highest": null,
+      "lowest": null,
+      "frozen": false
+    }
   }
 }
