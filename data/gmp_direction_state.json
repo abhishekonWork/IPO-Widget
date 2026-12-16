@@ -603,7 +603,7 @@
     },
     "last_gmp": 12,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 12
   },
   "Monomark Engineering": {
@@ -615,7 +615,7 @@
     },
     "last_gmp": 12,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 12
   },
   "Matangi Rubber": {
@@ -627,7 +627,7 @@
     },
     "last_gmp": 13,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 13
   },
   "Swara Baby Products": {
@@ -639,13 +639,13 @@
     },
     "last_gmp": 1,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 1
   },
   "Encube Ethicals": {
     "last_gmp": 213,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 213,
     "gmp_extremes": {
       "opening": 23.29,
@@ -663,7 +663,7 @@
     },
     "last_gmp": 14,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 14
   },
   "Travelstack Tech": {
@@ -687,7 +687,7 @@
     },
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 0
   },
   "Mehta Hitech": {
@@ -698,9 +698,9 @@
       "frozen": false
     },
     "last_gmp": 26,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 24
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 26
   },
   "InCred Holdings": {
     "gmp_extremes": {
@@ -710,9 +710,9 @@
       "frozen": false
     },
     "last_gmp": -3,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 0
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": -3
   },
   "Milestone Gears": {
     "gmp_extremes": {
@@ -722,9 +722,9 @@
       "frozen": false
     },
     "last_gmp": 6,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 7
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 6
   },
   "Veritas Finance": {
     "gmp_extremes": {
@@ -746,9 +746,9 @@
       "frozen": false
     },
     "last_gmp": 1,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 2
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 1
   },
   "Lalbaba Engineering": {
     "gmp_extremes": {
@@ -758,14 +758,14 @@
       "frozen": false
     },
     "last_gmp": 97,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 95
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 97
   },
   "OYO": {
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 0,
     "gmp_extremes": {
       "opening": 9.62,
@@ -782,9 +782,9 @@
       "frozen": false
     },
     "last_gmp": 57,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 55
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 57
   },
   "Svatantra Microfin": {
     "gmp_extremes": {
@@ -794,9 +794,9 @@
       "frozen": false
     },
     "last_gmp": 2,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 9
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 2
   },
   "Appl Containers": {
     "gmp_extremes": {
@@ -807,7 +807,7 @@
     },
     "last_gmp": 24,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 24
   },
   "Sillverton Industries": {
@@ -818,9 +818,9 @@
       "frozen": false
     },
     "last_gmp": 10,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 9
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 10
   },
   "NDR InvIT Trust InvIT": {
     "gmp_extremes": {
@@ -838,9 +838,9 @@
       "frozen": false
     },
     "last_gmp": 295,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 203
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 295
   },
   "Hotel Polo Towers": {
     "gmp_extremes": {
@@ -859,7 +859,7 @@
     },
     "last_gmp": 5,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-15",
+    "last_seen_day": "2026-12-16",
     "prev_day_close_gmp": 5
   },
   "Carlsberg India": {
@@ -870,8 +870,8 @@
       "frozen": false
     },
     "last_gmp": 101,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-15",
-    "prev_day_close_gmp": 103
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-16",
+    "prev_day_close_gmp": 101
   }
 }
