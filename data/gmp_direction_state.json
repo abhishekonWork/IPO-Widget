@@ -603,7 +603,7 @@
     },
     "last_gmp": 12,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-16",
+    "last_seen_day": "2026-12-17",
     "prev_day_close_gmp": 12
   },
   "Monomark Engineering": {
@@ -663,7 +663,7 @@
     },
     "last_gmp": 14,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-16",
+    "last_seen_day": "2026-12-17",
     "prev_day_close_gmp": 14
   },
   "Travelstack Tech": {
@@ -687,7 +687,7 @@
     },
     "last_gmp": 0,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-16",
+    "last_seen_day": "2026-12-17",
     "prev_day_close_gmp": 0
   },
   "Mehta Hitech": {
@@ -699,7 +699,7 @@
     },
     "last_gmp": 26,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-16",
+    "last_seen_day": "2026-12-17",
     "prev_day_close_gmp": 26
   },
   "InCred Holdings": {
@@ -723,7 +723,7 @@
     },
     "last_gmp": 6,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-16",
+    "last_seen_day": "2026-12-17",
     "prev_day_close_gmp": 6
   },
   "Veritas Finance": {
@@ -746,9 +746,9 @@
       "frozen": false
     },
     "last_gmp": 3,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": 1
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 3
   },
   "Lalbaba Engineering": {
     "gmp_extremes": {
@@ -758,9 +758,9 @@
       "frozen": false
     },
     "last_gmp": 114,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": 97
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 114
   },
   "OYO": {
     "last_gmp": 0,
@@ -782,9 +782,9 @@
       "frozen": false
     },
     "last_gmp": 49,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": 57
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 49
   },
   "Svatantra Microfin": {
     "gmp_extremes": {
@@ -794,9 +794,9 @@
       "frozen": false
     },
     "last_gmp": 1,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": 2
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 1
   },
   "Appl Containers": {
     "gmp_extremes": {
@@ -806,9 +806,9 @@
       "frozen": false
     },
     "last_gmp": 26,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": 24
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 26
   },
   "Sillverton Industries": {
     "gmp_extremes": {
@@ -818,9 +818,9 @@
       "frozen": false
     },
     "last_gmp": 6,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": 10
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 6
   },
   "NDR InvIT Trust InvIT": {
     "gmp_extremes": {
@@ -838,9 +838,9 @@
       "frozen": false
     },
     "last_gmp": 303,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": 295
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 303
   },
   "Hotel Polo Towers": {
     "gmp_extremes": {
@@ -859,7 +859,7 @@
     },
     "last_gmp": 5,
     "last_direction": "flat",
-    "last_seen_day": "2026-12-16",
+    "last_seen_day": "2026-12-17",
     "prev_day_close_gmp": 5
   },
   "Carlsberg India": {
@@ -870,15 +870,15 @@
       "frozen": false
     },
     "last_gmp": 90,
-    "last_direction": "up",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": 101
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 90
   },
   "Transline Technologies": {
     "last_gmp": 7,
-    "last_direction": "down",
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": null,
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 7,
     "gmp_extremes": {
       "opening": null,
       "highest": null,
@@ -904,9 +904,9 @@
   },
   "Sagar Defence Engineering": {
     "last_gmp": 27,
-    "last_direction": null,
-    "last_seen_day": "2026-12-16",
-    "prev_day_close_gmp": null,
+    "last_direction": "flat",
+    "last_seen_day": "2026-12-17",
+    "prev_day_close_gmp": 27,
     "gmp_extremes": {
       "opening": null,
       "highest": null,
