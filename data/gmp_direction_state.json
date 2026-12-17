@@ -908,9 +908,9 @@
     "last_seen_day": "2026-12-17",
     "prev_day_close_gmp": 27,
     "gmp_extremes": {
-      "opening": null,
-      "highest": null,
-      "lowest": null,
+      "opening": 27.55,
+      "highest": 27.55,
+      "lowest": 27.55,
       "frozen": false
     }
   }
